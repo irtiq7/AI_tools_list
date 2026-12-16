@@ -1339,6 +1339,19 @@ Language Agents as Optimizable Graphs
 - [GitHub](https://github.com/metauto-ai/GPTSwarm)
 - [Founder's X (Twitter)](https://twitter.com/MingchenZhuge)
 
+## [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)
+Zero-auth Remote MCP, 5 SKILL.md modules, and free Asia-Pacific health & nutrition calculators
+
+**Category:** Tool for agents, MCP, Healthcare
+
+**Description:**
+- Exposes read-only public-health lookups, 15-language Vietnam hospital and clinic guides, and clinical/nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c) over a zero-auth Streamable HTTP MCP (`https://healthvietnam.com/mcp`).
+- Ships 5 installable `SKILL.md` clinical and nutrition safety workflows (`skills/`) under CC-BY-4.0 with non-diagnostic boundaries and red-flag escalation rules.
+
+**Links:**
+- [GitHub](https://github.com/healthvietnam/healthvietnam.com)
+- [MCP Endpoint](https://healthvietnam.com/mcp)
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
