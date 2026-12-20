@@ -3882,6 +3882,7 @@ Chrome extension - general purpose AI agent
 - [Launch announcement](https://twitter.com/mattshumer_/status/1673730806865358848)
 - [Google Chrome Extension](https://chrome.google.com/webstore/detail/hyperwrite-ai-writing-com/kljjoeapehcmaphfcjkmbhkinoaopdnd)
 - [Article](https://venturebeat.com/ai/hyperwrite-unveils-breakthrough-ai-agent-that-can-surf-the-web-like-a-human/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## [Phind](https://www.phind.com/)
 Personal programming and research AI assistant
