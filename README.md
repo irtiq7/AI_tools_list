@@ -4083,6 +4083,19 @@ Automated migrations and upgrades for your code
 - [Discord](https://discord.com/invite/ZhYUEjsW3Z)
 - Founder: [Eric Rowell](https://twitter.com/ericdrowell)
 
+## [Seele AI](https://www.seeles.ai/)
+AI agent for game development
+
+**Category:** Coding
+
+**Description:**
+- Generates gameplay code and scene assets from natural language.
+- Lets developers test a level in the browser and refine the controls in chat.
+
+**Links:**
+- [Web](https://www.seeles.ai/)
+- [API documentation](https://www.seeles.ai/docs/api)
+
 ## [Sentius](https://www.sentius.ai/)
 AI Agent operates browser to do your tasks for you
 
