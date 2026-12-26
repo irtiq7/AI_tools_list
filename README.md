@@ -4062,6 +4062,14 @@ Digital AI assistant for notes, tasks, and tools
 - [Slack](https://sagacommunity.slack.com/join/shared_invite/zt-13m3lrrdt-1x6~l6sLuR8CX~4c3fWwHA#/shared-invite/email)
 - [Discord](https://discord.com/invite/cgz2mUEq7P)
 
+## [Seb AI](https://sebaioffical.lovable.app) Seb AI (https://sebaioffical.lovable.app) — free AI chat, no sign-up, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API with tools+reasoning supported, all models trained by Seb AI Inc.  
+
+**Category:** General purpose, Content creation, Coding  
+
+**Description:** - Seb AI (https://sebaioffical.lovable.app) — free AI chat, no sign-up, free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1, API with tools+reasoning supported, all models trained by Seb AI Inc.  
+
+**Links:** - [Web](https://sebaioffical.lovable.app)  
+
 ## [Second](https://www.second.dev/)
 Automated migrations and upgrades for your code
 
